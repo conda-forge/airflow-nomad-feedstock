@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-nomad
-  version: "0.2.1"
+  version: "0.2.3"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/airflow-nomad/airflow_nomad-${{ version }}.tar.gz
-  sha256: 572aa18793fbf002aaecbd6f1effed421742f2ca5c3708df5986f47ee3fe14fb
+  sha256: f4c54d8c0b0cc59ef224100d9a399f26476937a7b74e6166e6564ebf905e4e83
 
 build:
   number: 0
@@ -24,8 +24,8 @@ requirements:
     - hatchling
   run:
     - python >=${{ python_min }}
-    - airflow-ha >=1.6.5,<1.7
-    - airflow-pydantic >=1.7.0,<1.8
+    - airflow-ha >=1.6.5,<1.8
+    - airflow-pydantic >=1.7.0,<1.9
     - nomad-pydantic >=0.2.0,<0.3
 
 tests:
